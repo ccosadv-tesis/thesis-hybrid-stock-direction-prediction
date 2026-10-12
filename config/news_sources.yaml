@@ -1,0 +1,37 @@
+sources:
+  newsapi:
+    enabled: true
+    source_order: 1
+    source_group: company_sector_regulatory_news
+    description: "Noticias generales por empresa, sector, tecnología y regulación."
+    base_url: "https://newsapi.org/v2/everything"
+    language: "en"
+    page_size: 20
+    max_pages_per_query: 1
+    lookback_days: 7
+    min_relevance_score: 0.55
+    excluded_sources:
+      - "Pypi.org"
+      - "Screen Rant"
+      - "Covers.com"
+      - "Bringatrailer.com"
+      - "Consequence.net"
+      - "Exystence.net"
+
+  gdelt:
+    enabled: true
+    source_order: 2
+    source_group: geopolitical_regulatory_country_events
+    description: "Eventos geopolíticos, regulatorios, sociales y por país/región."
+
+  weather:
+    enabled: false
+    source_order: 3
+    source_group: weather_supply_chain_events
+    description: "Eventos climáticos y meteorológicos que puedan afectar operación, manufactura o supply chain."
+
+  fmp:
+    enabled: false
+    source_order: 4
+    source_group: financial_market_news
+    description: "Noticias financieras y corporativas específicas por ticker."

@@ -1,0 +1,112 @@
+{
+  "artifact": "scientific_code_lineage",
+  "created_at_utc": "2026-09-15T03:21:57.185164+00:00",
+  "historical_source_repository": "tesis_bursatil_ai",
+  "canonical_repository": "tesis_codigo_final_github",
+  "scientific_code_root": "src/scientific_t1",
+  "entries": [
+    {
+      "historical_path": "src/thesis_final_t1/apply_episode_motif_calibration_annotations_t1.py",
+      "historical_sha256": "93dc46c04c52ff480d81913a328cbbfa69b50d2b4a24d701e4ea2bbe7f693dd7",
+      "canonical_path": "src/scientific_t1/apply_episode_motif_calibration_annotations.py",
+      "canonical_sha256": "93dc46c04c52ff480d81913a328cbbfa69b50d2b4a24d701e4ea2bbe7f693dd7",
+      "migration_type": "RENAMED_IDENTICAL"
+    },
+    {
+      "historical_path": "src/thesis_final_t1/audit_semantic_financial_configurations_aligned_2026_t1.py",
+      "historical_sha256": "af585729210d8c27c663eac801327044dfa3c59d7c2bf3a2b8f6cfa9f7379855",
+      "canonical_path": "src/scientific_t1/audit_aligned_configuration_robustness_2026.py",
+      "canonical_sha256": "6131dcbc8abb4e24d8a85aa0630207b021a53db62525ac8b4b4a844d134ed272",
+      "migration_type": "RENAMED_REFERENCE_UPDATE"
+    },
+    {
+      "historical_path": "src/thesis_final_t1/audit_semantic_parameter_stability_t1.py",
+      "historical_sha256": "d8b0e3b70e204355a23d42ebcc5d50643bd0956b6df91aed787e313306791d89",
+      "canonical_path": "src/scientific_t1/audit_semantic_parameter_stability.py",
+      "canonical_sha256": "d8b0e3b70e204355a23d42ebcc5d50643bd0956b6df91aed787e313306791d89",
+      "migration_type": "RENAMED_IDENTICAL"
+    },
+    {
+      "historical_path": "src/thesis_final_t1/build_daily_semantic_pattern_features_t1.py",
+      "historical_sha256": "8ca99bc47c3d3397eb239e261ddc06f727c95292dda30a66ab22bc193b405be3",
+      "canonical_path": "src/scientific_t1/build_daily_semantic_pattern_features.py",
+      "canonical_sha256": "8ca99bc47c3d3397eb239e261ddc06f727c95292dda30a66ab22bc193b405be3",
+      "migration_type": "RENAMED_IDENTICAL"
+    },
+    {
+      "historical_path": "src/thesis_final_t1/build_full_semantic_construction_t1.py",
+      "historical_sha256": "0a659d12cafc57b2a039482ecd1caabaee50571b24f34f2d1cc8409e38d66117",
+      "canonical_path": "src/scientific_t1/build_semantic_episode_motif_structure.py",
+      "canonical_sha256": "0a659d12cafc57b2a039482ecd1caabaee50571b24f34f2d1cc8409e38d66117",
+      "migration_type": "RENAMED_IDENTICAL"
+    },
+    {
+      "historical_path": "src/thesis_final_t1/build_online_semantic_construction_pilot_representative_t1.py",
+      "historical_sha256": "18ccf698bebcd6f8c367b67076a56ecdbdfc1579c3b92888647a90163608ad5d",
+      "canonical_path": "src/scientific_t1/build_semantic_episode_motif_construction.py",
+      "canonical_sha256": "18ccf698bebcd6f8c367b67076a56ecdbdfc1579c3b92888647a90163608ad5d",
+      "migration_type": "RENAMED_IDENTICAL"
+    },
+    {
+      "historical_path": "src/thesis_final_t1/build_online_semantic_construction_pilot_t1.py",
+      "historical_sha256": "f55a5d6172e48c147d6fc1e798aab84730eb49f6ac8872d1161e00886c7dc67b",
+      "canonical_path": "src/scientific_t1/validate_pre_evaluation_semantic_construction.py",
+      "canonical_sha256": "f55a5d6172e48c147d6fc1e798aab84730eb49f6ac8872d1161e00886c7dc67b",
+      "migration_type": "RENAMED_IDENTICAL"
+    },
+    {
+      "historical_path": "src/thesis_final_t1/compare_baseline_hybrid_final_t1.py",
+      "historical_sha256": "170b30e377dbfe5c0e215c6e62cd11e103bccc5fbc669d5e602d54d14280b6b0",
+      "canonical_path": "src/scientific_t1/compare_baseline_hybrid.py",
+      "canonical_sha256": "170b30e377dbfe5c0e215c6e62cd11e103bccc5fbc669d5e602d54d14280b6b0",
+      "migration_type": "RENAMED_IDENTICAL"
+    },
+    {
+      "historical_path": "src/thesis_final_t1/run_full_exhaustive_pattern_experiment_t1.py",
+      "historical_sha256": "6f3effeea8ae3a92fb3d191720e1b932bab6d8a19b33486dc23c5b5b318f1be7",
+      "canonical_path": "src/scientific_t1/run_scientific_pattern_pipeline.py",
+      "canonical_sha256": "6f3effeea8ae3a92fb3d191720e1b932bab6d8a19b33486dc23c5b5b318f1be7",
+      "migration_type": "RENAMED_IDENTICAL"
+    },
+    {
+      "historical_path": "src/thesis_final_t1/run_hybrid_walk_forward_t1.py",
+      "historical_sha256": "6c414695412348f9157e2a4d917b2a9f6f2a42c6677f478ed9417fed0cb14acd",
+      "canonical_path": "src/scientific_t1/run_hybrid_walk_forward.py",
+      "canonical_sha256": "6c414695412348f9157e2a4d917b2a9f6f2a42c6677f478ed9417fed0cb14acd",
+      "migration_type": "RENAMED_IDENTICAL"
+    },
+    {
+      "historical_path": "src/thesis_final_t1/run_semantic_financial_similarity_aligned_sensitivity_replay_t1.py",
+      "historical_sha256": "a730b7fc2806a706a10effcb0b6a5a8092e22ef3cfa9811148e7648a705f1eaa",
+      "canonical_path": "src/scientific_t1/run_aligned_configuration_sensitivity.py",
+      "canonical_sha256": "a730b7fc2806a706a10effcb0b6a5a8092e22ef3cfa9811148e7648a705f1eaa",
+      "migration_type": "RENAMED_IDENTICAL"
+    },
+    {
+      "historical_path": "src/thesis_final_t1/run_semantic_financial_similarity_aligned_t1.py",
+      "historical_sha256": "11d86eb89bc232966399b8ba709d67e8648bf284f3192d8ac95a5cc8ea6e3a68",
+      "canonical_path": "src/scientific_t1/run_aligned_semantic_financial_fusion.py",
+      "canonical_sha256": "11d86eb89bc232966399b8ba709d67e8648bf284f3192d8ac95a5cc8ea6e3a68",
+      "migration_type": "RENAMED_IDENTICAL"
+    },
+    {
+      "historical_path": "src/thesis_final_t1/select_episode_motif_parameters_t1.py",
+      "historical_sha256": "49d66312caa9a33cfad9adbfbcad9c027dfc71c4c52a544ec48b008f03cada32",
+      "canonical_path": "src/scientific_t1/select_semantic_episode_motif_parameters.py",
+      "canonical_sha256": "49d66312caa9a33cfad9adbfbcad9c027dfc71c4c52a544ec48b008f03cada32",
+      "migration_type": "RENAMED_IDENTICAL"
+    }
+  ],
+  "operational_derivative": {
+    "historical_source_path": "src/thesis_final_t1/build_online_semantic_construction_pilot_representative_t1.py",
+    "historical_source_sha256": "18ccf698bebcd6f8c367b67076a56ecdbdfc1579c3b92888647a90163608ad5d",
+    "operational_path": "src/pipeline/t1_operational/semantic_episode_motif_construction.py",
+    "operational_sha256": "c009c30f1aee9086b814dfb231a6afb77929661996e5348d7752b4866c2cb6d6",
+    "derivation": "DUPLICATED_FOR_OPERATIONAL_SEPARATION_WITH_ROOT_DEPTH_ADJUSTMENT"
+  },
+  "operational_refactor": {
+    "file": "src/pipeline/t1_operational/update_semantic_state.py",
+    "sha256_before": "29adaad7ac92c886b8b967817c3911b20d4fc2ae34276d8c7b373995dd0a8dc9",
+    "sha256_after": "4f45dbcebe885b5f114388fecfc2fb21968084836bb7d491d364ad65659d3f6b"
+  }
+}

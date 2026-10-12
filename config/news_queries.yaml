@@ -1,0 +1,139 @@
+AAPL:
+  company_name: Apple Inc.
+  company:
+  - Apple stock
+  - AAPL shares
+  - Apple earnings
+  technology:
+  - Apple artificial intelligence
+  - Apple silicon
+  supply_chain:
+  - Apple supply chain
+  regulatory:
+  - Apple antitrust
+  - Apple App Store regulation
+MSFT:
+  company_name: Microsoft Corporation
+  company:
+  - Microsoft stock
+  - MSFT shares
+  - Microsoft earnings
+  technology:
+  - Microsoft artificial intelligence
+  - Microsoft Copilot
+  cloud:
+  - Microsoft Azure growth
+  - Microsoft cloud revenue
+  regulatory:
+  - Microsoft antitrust
+NVDA:
+  company_name: NVIDIA Corporation
+  company:
+  - NVIDIA stock
+  - NVDA shares
+  - NVIDIA earnings
+  technology:
+  - NVIDIA artificial intelligence chips
+  - NVIDIA Blackwell
+  supply_chain:
+  - NVIDIA semiconductor supply chain
+  geopolitical:
+  - NVIDIA China export controls
+  - NVIDIA semiconductor restrictions
+AMZN:
+  company_name: Amazon.com Inc.
+  company:
+  - Amazon stock
+  - AMZN shares
+  - Amazon earnings
+  cloud:
+  - Amazon Web Services growth
+  - AWS cloud revenue
+  technology:
+  - Amazon artificial intelligence
+  regulatory:
+  - Amazon antitrust
+  - Amazon regulatory investigation
+GOOGL:
+  company_name: Alphabet Inc.
+  company:
+  - Alphabet stock
+  - GOOGL shares
+  - Alphabet earnings
+  technology:
+  - Google artificial intelligence
+  - Google Gemini
+  cloud:
+  - Google Cloud growth
+  regulatory:
+  - Google antitrust
+  - Google regulatory investigation
+META:
+  company_name: Meta Platforms Inc.
+  company:
+  - Meta Platforms stock
+  - META shares
+  - Meta earnings
+  - Meta advertising revenue
+  technology:
+  - Meta artificial intelligence
+  - Meta AI infrastructure
+  regulatory:
+  - Meta antitrust
+  - Meta privacy regulation
+AVGO:
+  company_name: Broadcom Inc.
+  company:
+  - Broadcom stock
+  - AVGO shares
+  - Broadcom earnings
+  technology:
+  - Broadcom artificial intelligence chips
+  - Broadcom VMware
+  supply_chain:
+  - Broadcom semiconductor supply chain
+  regulatory:
+  - Broadcom antitrust
+  - Broadcom VMware regulation
+TSLA:
+  company_name: Tesla Inc.
+  company:
+  - Tesla stock
+  - TSLA shares
+  - Tesla earnings
+  technology:
+  - Tesla artificial intelligence
+  - Tesla autonomous driving
+  supply_chain:
+  - Tesla battery supply chain
+  regulatory:
+  - Tesla regulatory investigation
+  - Tesla vehicle safety investigation
+AMD:
+  company_name: Advanced Micro Devices Inc.
+  company:
+  - AMD stock
+  - AMD shares
+  - AMD earnings
+  technology:
+  - AMD artificial intelligence chips
+  - AMD Instinct GPU
+  - AMD EPYC processors
+  supply_chain:
+  - AMD semiconductor supply chain
+  geopolitical:
+  - AMD China export controls
+NFLX:
+  company_name: Netflix Inc.
+  company:
+  - Netflix stock
+  - NFLX shares
+  - Netflix earnings
+  - Netflix subscriber growth
+  technology:
+  - Netflix streaming technology
+  regulatory:
+  - Netflix content regulation
+  macro:
+  - Netflix advertising revenue
+  - Netflix content spending

@@ -1,0 +1,82 @@
+# =============================================================================
+# Python
+# =============================================================================
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# =============================================================================
+# Virtual environments
+# =============================================================================
+.venv/
+.venv*/
+venv/
+env/
+
+# =============================================================================
+# Secrets
+# =============================================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+service_account*.json
+
+# =============================================================================
+# macOS / IDE
+# =============================================================================
+.DS_Store
+.vscode/
+.idea/
+
+# =============================================================================
+# Runtime data / models / generated artifacts
+# =============================================================================
+data/
+artifacts/
+archive/
+reports/
+logs/
+outputs/
+models/
+
+# =============================================================================
+# Operational runtime state
+# =============================================================================
+runtime_status_t1.json
+*_operational_t1.csv
+*_operational_t1.csv.gz
+*_candidate_t1.csv
+*_candidate_t1.csv.gz
+*_manifest_t1.json
+
+# =============================================================================
+# Backups / temporary files
+# =============================================================================
+*_backup_*
+*.backup_*
+*.bak
+*.tmp
+*.temp
+*~
+
+# Local runtime links — never version
+/data
+/artifacts
+/manifests
+/reports
+/.venv_thesis_final_t1_semantic
+
+# =============================================================================
+# Final GitHub repository hygiene
+# Local validation workspaces, caches and patch backups are not versioned.
+# =============================================================================
+/.smoke_test_workspace_*/
+/.final_app_smoke_cache/
+/PATCH_BACKUPS/
+/.final_layout_stage/

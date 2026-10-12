@@ -1,0 +1,91 @@
+project:
+  name: tesis_bursatil_ai
+  academic_scope: "10 empresas representativas del NASDAQ-100"
+  historical_start_date: "2021-01-01"
+  historical_end_date: "auto"
+  horizons:
+    - 1
+    - 3
+    - 5
+    - 7
+
+execution:
+  # Mientras estamos en expansión, el pipeline/app siguen usando solo las acciones activas.
+  # Cuando las 10 acciones tengan datos completos, cambiar a true.
+  use_target_universe_for_pipeline: false
+
+  # Backfill histórico controlado. Se activará cuando empecemos a cargar 5 años/10 acciones.
+  enable_historical_backfill: false
+
+  # Por la licencia developer y el límite de llamadas.
+  max_api_calls_per_run: 80
+
+active_tickers:
+  - AAPL
+  - MSFT
+  - NVDA
+
+target_tickers:
+  - AAPL
+  - MSFT
+  - NVDA
+  - AMZN
+  - GOOGL
+  - META
+  - AVGO
+  - TSLA
+  - AMD
+  - NFLX
+
+tickers:
+  - ticker: AAPL
+    company: Apple Inc.
+    aliases: [apple, apple inc, iphone, app store, tim cook]
+
+  - ticker: MSFT
+    company: Microsoft Corporation
+    aliases: [microsoft, microsoft corporation, azure, copilot, openai, satya nadella]
+
+  - ticker: NVDA
+    company: NVIDIA Corporation
+    aliases: [nvidia, nvidia corporation, gpu, blackwell, ai chips, jensen huang]
+
+  - ticker: AMZN
+    company: Amazon.com Inc.
+    aliases: [amazon, amazon.com, aws, amazon web services, prime, andy jassy]
+
+  - ticker: GOOGL
+    company: Alphabet Inc.
+    aliases: [alphabet, google, google cloud, youtube, gemini, sundar pichai]
+
+  - ticker: META
+    company: Meta Platforms Inc.
+    aliases: [meta, meta platforms, facebook, instagram, whatsapp, mark zuckerberg]
+
+  - ticker: AVGO
+    company: Broadcom Inc.
+    aliases: [broadcom, broadcom inc, vmware, semiconductor, chips]
+
+  - ticker: TSLA
+    company: Tesla Inc.
+    aliases: [tesla, tesla inc, electric vehicles, ev, gigafactory, elon musk]
+
+  - ticker: AMD
+    company: Advanced Micro Devices Inc.
+    aliases: [amd, advanced micro devices, ryzen, epyc, instinct gpu, lisa su]
+
+  - ticker: NFLX
+    company: Netflix Inc.
+    aliases: [netflix, streaming, subscriber growth, content spending]
+
+news_relevance_terms:
+  AAPL: [aapl, apple inc, iphone, app store, tim cook]
+  MSFT: [msft, microsoft, azure, microsoft copilot, satya nadella]
+  NVDA: [nvda, nvidia, blackwell, jensen huang]
+  AMZN: [amzn, amazon.com, amazon web services, andy jassy]
+  GOOGL: [googl, alphabet inc, google, google cloud, sundar pichai]
+  META: [meta platforms, facebook, instagram, whatsapp, mark zuckerberg]
+  AVGO: [avgo, broadcom, vmware, hock tan]
+  TSLA: [tsla, tesla, gigafactory, elon musk]
+  AMD: [amd, advanced micro devices, ryzen, epyc, lisa su]
+  NFLX: [nflx, netflix, ted sarandos, reed hastings]

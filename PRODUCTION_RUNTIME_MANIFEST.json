@@ -1,0 +1,205 @@
+{
+  "manifest_name": "PRODUCTION_RUNTIME_MANIFEST",
+  "generated_utc": "2026-09-19T17:07:37.477793+00:00",
+  "production_definition": "Files statically reachable from the Streamlit application and its operational update workflow initiated by the 'Actualizar datos' button, plus required static configuration and application assets.",
+  "functional_python_count": 21,
+  "config_count": 5,
+  "asset_count": 1,
+  "runtime_data_included": false,
+  "models_included": false,
+  "credentials_included": false,
+  "files": [
+    {
+      "path": ".env.example",
+      "classification": "ENVIRONMENT_TEMPLATE",
+      "sha256": "b44badea369780d2b2d221688096689eb79d73be3b872d3c2777edadb92500ab",
+      "size_bytes": 281
+    },
+    {
+      "path": ".gitignore",
+      "classification": "REPOSITORY_CONTROL",
+      "sha256": "02742e371a5fe66b304771bd9dbd5495de6ef67fc4bf4daf9966cacf1a79bd01",
+      "size_bytes": 1824
+    },
+    {
+      "path": "config/config.yaml",
+      "classification": "PRODUCTION_RUNTIME_CONFIG",
+      "sha256": "7b0ca51def3f7768f05357e667836aa9157ed93f7561cb6b0b779f981cfeadca",
+      "size_bytes": 1214
+    },
+    {
+      "path": "config/news_queries.yaml",
+      "classification": "PRODUCTION_RUNTIME_CONFIG",
+      "sha256": "6493c9d7e312809e7b6a508bae10daa88dad2214436ffd5ac709a0ecaf0840e1",
+      "size_bytes": 2919
+    },
+    {
+      "path": "config/news_sources.yaml",
+      "classification": "PRODUCTION_RUNTIME_CONFIG",
+      "sha256": "b98c6907361d9d1ef896be81d35a7998277f329760a8386dfceedd8a0f13b58c",
+      "size_bytes": 1091
+    },
+    {
+      "path": "config/thesis_final_t1/pipeline_config_t1.json",
+      "classification": "PRODUCTION_RUNTIME_CONFIG",
+      "sha256": "04bf578be68036c4ef9caf79b82300eaacd47f7ec10f56c32d53f18698407e80",
+      "size_bytes": 29546
+    },
+    {
+      "path": "config/universe.yaml",
+      "classification": "PRODUCTION_RUNTIME_CONFIG",
+      "sha256": "bcd2be57b3aff48774f32c57950cd6e1ab2ec09fbc930633cba2a69af8accad3",
+      "size_bytes": 2643
+    },
+    {
+      "path": "src/__init__.py",
+      "classification": "PYTHON_PACKAGE_MARKER",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "src/app/decision_dashboard.py",
+      "classification": "PRODUCTION_RUNTIME_PYTHON",
+      "sha256": "1bd5dbe562f9012935ae31459beaed94f7994d2ae8dab8d836bde75bee5dff3e",
+      "size_bytes": 206600
+    },
+    {
+      "path": "src/app/modules/dashboard_core.py",
+      "classification": "PRODUCTION_RUNTIME_PYTHON",
+      "sha256": "ae12e3056e8f4dc341bcd16c59b86445296ee5fe39e04d7658a235e6e5d08ef1",
+      "size_bytes": 59898
+    },
+    {
+      "path": "src/app/logo.png",
+      "classification": "PRODUCTION_RUNTIME_ASSET",
+      "sha256": "35a0effbeea6cecae5339fc5168f9a334c9e8309b663baa8ba3a555bb8c9f6cc",
+      "size_bytes": 469652
+    },
+    {
+      "path": "src/common/__init__.py",
+      "classification": "PYTHON_PACKAGE_MARKER",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "src/common/universe.py",
+      "classification": "PRODUCTION_RUNTIME_PYTHON",
+      "sha256": "d847b997bbf9bcf0e249db25df8517b78b0eaef8c63da8df7494842bcd9e962e",
+      "size_bytes": 3937
+    },
+    {
+      "path": "src/expansion/__init__.py",
+      "classification": "PYTHON_PACKAGE_MARKER",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "src/pipeline/modules/p02_gdelt_ingestion.py",
+      "classification": "PRODUCTION_RUNTIME_PYTHON",
+      "sha256": "8d467d72a04e4e192926805c6959d62c69085f2a66777a26f3e208ce9534f915",
+      "size_bytes": 26794
+    },
+    {
+      "path": "src/pipeline/modules/p03_newsapi_events.py",
+      "classification": "PRODUCTION_RUNTIME_PYTHON",
+      "sha256": "b648bb9130e4d2bc3008e507a284840f50da6427aed00fd2ea04040182f9f5e8",
+      "size_bytes": 6408
+    },
+    {
+      "path": "src/pipeline/modules/p01_yahoo_finance_ingestion.py",
+      "classification": "PRODUCTION_RUNTIME_PYTHON",
+      "sha256": "6bc8b6afa0ea29facc405b69d64eaff3c65a3a574cb457eee3c220aaa0c3fe71",
+      "size_bytes": 16371
+    },
+    {
+      "path": "src/pipeline/modules/p03_newsapi_provider.py",
+      "classification": "PRODUCTION_RUNTIME_PYTHON",
+      "sha256": "8945f097da0d5718489e365036cbb926926bc61845eb971a565d673f87c499d2",
+      "size_bytes": 7705
+    },
+    {
+      "path": "src/pipeline/modules/p03_newsapi_backfill.py",
+      "classification": "PRODUCTION_RUNTIME_PYTHON",
+      "sha256": "b608a61b4bd8fac3729f08c66f064535f0b8c1e9d6b0d885f3832297705040f8",
+      "size_bytes": 28726
+    },
+    {
+      "path": "src/pipeline/modules/p05_semantic_candidate_builder.py",
+      "classification": "PRODUCTION_RUNTIME_PYTHON",
+      "sha256": "3ef1468d5392847c1eea4a511f618ecf0c2d7e03e93161a14d681a3bbea44149",
+      "size_bytes": 76862
+    },
+    {
+      "path": "src/pipeline/phases/phase_03_newsapi.py",
+      "classification": "PRODUCTION_RUNTIME_PYTHON",
+      "sha256": "17c84c33dba74c6c3f7251324cc83f7a729f432eece80c73507f162a048c0d0e",
+      "size_bytes": 35866
+    },
+    {
+      "path": "src/pipeline/phases/phase_07_hybrid_prediction.py",
+      "classification": "PRODUCTION_RUNTIME_PYTHON",
+      "sha256": "5f6087f8fdfc52496173412d12955c3ecf430051532c714577f511ee3fe0c769",
+      "size_bytes": 92429
+    },
+    {
+      "path": "src/pipeline/phases/phase_05_semantic.py",
+      "classification": "PRODUCTION_RUNTIME_PYTHON",
+      "sha256": "3e193423f24ac9d0d1ede4da66448ab359bc2c5ad26fac2ddc098349c8699eb2",
+      "size_bytes": 60975
+    },
+    {
+      "path": "src/pipeline/modules/p05_semantic_identity_resolver.py",
+      "classification": "PRODUCTION_RUNTIME_PYTHON",
+      "sha256": "e793acd3b22f7cb9795a8c597f7012fc80199a46567a1d50793d4e51cb0cd5df",
+      "size_bytes": 53250
+    },
+    {
+      "path": "src/pipeline/run_daily_t1_operational.py",
+      "classification": "PRODUCTION_RUNTIME_PYTHON",
+      "sha256": "f1e0a07b036c5788df7c03ce70f670ac80258c7bcb0129cf1329a835ed301b6a",
+      "size_bytes": 87360
+    },
+    {
+      "path": "src/pipeline/phases/phase_04_baseline.py",
+      "classification": "PRODUCTION_RUNTIME_PYTHON",
+      "sha256": "392d3a8ec7d79e72fa623d89a69c4747ab1e9187aa36322efed4a7393cbe9112",
+      "size_bytes": 51030
+    },
+    {
+      "path": "src/pipeline/phases/phase_06_champion_challenger.py",
+      "classification": "PRODUCTION_RUNTIME_PYTHON",
+      "sha256": "a8ecb969d7e64d8dc38c742d5f0c738271c6a4fc380a7b29a3db564df04c6267",
+      "size_bytes": 72975
+    },
+    {
+      "path": "src/pipeline/phases/phase_01_financial.py",
+      "classification": "PRODUCTION_RUNTIME_PYTHON",
+      "sha256": "cbed81bcf40ec221151f836333cee9fc26acc410faf305ca2120cd4b33c8d0ef",
+      "size_bytes": 48556
+    },
+    {
+      "path": "src/pipeline/phases/phase_02_gdelt.py",
+      "classification": "PRODUCTION_RUNTIME_PYTHON",
+      "sha256": "d221ebaca4c76c9289ac826965b495b38ca644a23615b19b78dda64cd72d8ffa",
+      "size_bytes": 40054
+    },
+    {
+      "path": "src/pipeline/modules/p05_semantic_state_validator.py",
+      "classification": "PRODUCTION_RUNTIME_PYTHON",
+      "sha256": "91b9b29ead0a3a6ae341e2a8df1799a6350e60b0df38519dd95e71d96be234f9",
+      "size_bytes": 30955
+    },
+    {
+      "path": "src/pipeline/modules/p05_semantic_state_replay.py",
+      "classification": "PRODUCTION_RUNTIME_PYTHON",
+      "sha256": "bba0c926796976341c9cde0f98024645e91f5d8255e03170c27cecb64c9ba953",
+      "size_bytes": 58198
+    },
+    {
+      "path": "src/pipeline/modules/p05_semantic_episode_motif.py",
+      "classification": "PRODUCTION_RUNTIME_PYTHON",
+      "sha256": "c009c30f1aee9086b814dfb231a6afb77929661996e5348d7752b4866c2cb6d6",
+      "size_bytes": 69799
+    }
+  ]
+}
