@@ -2,75 +2,85 @@
   "artifact": "scientific_reproducibility_manifest",
   "created_at_utc": "2026-09-15T03:21:57.191851+00:00",
   "scope": "Canonical T+1 scientific code supporting the validated thesis results",
-  "code_root": "src/scientific_t1",
+  "code_root": "src/scientific",
   "functional_script_count": 13,
-  "package_initializer": "src/scientific_t1/__init__.py",
+  "package_initializer": "src/scientific/__init__.py",
   "scripts": [
     {
-      "path": "src/scientific_t1/apply_episode_motif_calibration_annotations.py",
-      "sha256": "93dc46c04c52ff480d81913a328cbbfa69b50d2b4a24d701e4ea2bbe7f693dd7",
+      "path": "src/scientific/apply_episode_motif_calibration_annotations.py",
+      "sha256": "30e2c16f88f12494026207a43ae8abf91de64079a6140939bdad72bb0b2a4efd",
       "migration_type": "RENAMED_IDENTICAL"
     },
     {
-      "path": "src/scientific_t1/audit_aligned_configuration_robustness_2026.py",
-      "sha256": "6131dcbc8abb4e24d8a85aa0630207b021a53db62525ac8b4b4a844d134ed272",
+      "path": "src/scientific/audit_aligned_configuration_robustness_2026.py",
+      "sha256": "79a3225bd5e7c1c8657b680c795edad9cd35f889f06139602d50ca5193c7e90d",
       "migration_type": "RENAMED_REFERENCE_UPDATE"
     },
     {
-      "path": "src/scientific_t1/audit_semantic_parameter_stability.py",
-      "sha256": "d8b0e3b70e204355a23d42ebcc5d50643bd0956b6df91aed787e313306791d89",
+      "path": "src/scientific/audit_semantic_parameter_stability.py",
+      "sha256": "b068e64b62f08e8cfcf0dd6871291ec6ca57c17e53309a1b3b7b6840a6f4e95f",
       "migration_type": "RENAMED_IDENTICAL"
     },
     {
-      "path": "src/scientific_t1/build_daily_semantic_pattern_features.py",
-      "sha256": "8ca99bc47c3d3397eb239e261ddc06f727c95292dda30a66ab22bc193b405be3",
+      "path": "src/scientific/build_daily_semantic_pattern_features.py",
+      "sha256": "a6816f00cbda93add7325820ee4e1a984cd35c8d597fb9b8e3c61fbc96661210",
       "migration_type": "RENAMED_IDENTICAL"
     },
     {
-      "path": "src/scientific_t1/build_semantic_episode_motif_structure.py",
-      "sha256": "0a659d12cafc57b2a039482ecd1caabaee50571b24f34f2d1cc8409e38d66117",
+      "path": "src/scientific/build_semantic_episode_motif_structure.py",
+      "sha256": "d2c19ec12ef88fb43559cc06b72c3a69c4b58713fa0a4de4afec7d6fc881922f",
       "migration_type": "RENAMED_IDENTICAL"
     },
     {
-      "path": "src/scientific_t1/build_semantic_episode_motif_construction.py",
-      "sha256": "18ccf698bebcd6f8c367b67076a56ecdbdfc1579c3b92888647a90163608ad5d",
+      "path": "src/scientific/build_semantic_episode_motif_construction.py",
+      "sha256": "632fa535393d8075232e7b7a555e17c9ea900b6ba50d58bcb8a387d6b355e695",
       "migration_type": "RENAMED_IDENTICAL"
     },
     {
-      "path": "src/scientific_t1/validate_pre_evaluation_semantic_construction.py",
-      "sha256": "f55a5d6172e48c147d6fc1e798aab84730eb49f6ac8872d1161e00886c7dc67b",
+      "path": "src/scientific/validate_pre_evaluation_semantic_construction.py",
+      "sha256": "aa95d84fc77d40f3686d7d98cb2d291a185839734e559d40fd8bca1103cf3761",
       "migration_type": "RENAMED_IDENTICAL"
     },
     {
-      "path": "src/scientific_t1/compare_baseline_hybrid.py",
-      "sha256": "170b30e377dbfe5c0e215c6e62cd11e103bccc5fbc669d5e602d54d14280b6b0",
+      "path": "src/scientific/compare_baseline_hybrid.py",
+      "sha256": "e14cd76f8c2cc3517524cd510e9cd0d8577ab46d43cfaca25c24061d36b97cf6",
       "migration_type": "RENAMED_IDENTICAL"
     },
     {
-      "path": "src/scientific_t1/run_scientific_pattern_pipeline.py",
-      "sha256": "6f3effeea8ae3a92fb3d191720e1b932bab6d8a19b33486dc23c5b5b318f1be7",
+      "path": "src/scientific/run_scientific_pattern_pipeline.py",
+      "sha256": "b10366a83ceec522fb0f2a8421844013d1adaee211217468c8ea8a523c74ba7f",
       "migration_type": "RENAMED_IDENTICAL"
     },
     {
-      "path": "src/scientific_t1/run_hybrid_walk_forward.py",
-      "sha256": "6c414695412348f9157e2a4d917b2a9f6f2a42c6677f478ed9417fed0cb14acd",
+      "path": "src/scientific/run_hybrid_walk_forward.py",
+      "sha256": "8cb52ebae9f1ce487503535fad9f0099d065f0430f9b58b2eb90dc91659c0580",
       "migration_type": "RENAMED_IDENTICAL"
     },
     {
-      "path": "src/scientific_t1/run_aligned_configuration_sensitivity.py",
-      "sha256": "a730b7fc2806a706a10effcb0b6a5a8092e22ef3cfa9811148e7648a705f1eaa",
+      "path": "src/scientific/run_aligned_configuration_sensitivity.py",
+      "sha256": "fdc795b7cce4cefff30a41b87ba08d3d4deb20ac1594acdd409010396344e00c",
       "migration_type": "RENAMED_IDENTICAL"
     },
     {
-      "path": "src/scientific_t1/run_aligned_semantic_financial_fusion.py",
-      "sha256": "11d86eb89bc232966399b8ba709d67e8648bf284f3192d8ac95a5cc8ea6e3a68",
+      "path": "src/scientific/run_aligned_semantic_financial_fusion.py",
+      "sha256": "eca4dc9fd344346c8db6facdfaf5ef305ae5411e6517012818c8740a70b9c3bd",
       "migration_type": "RENAMED_IDENTICAL"
     },
     {
-      "path": "src/scientific_t1/select_semantic_episode_motif_parameters.py",
-      "sha256": "49d66312caa9a33cfad9adbfbcad9c027dfc71c4c52a544ec48b008f03cada32",
+      "path": "src/scientific/select_semantic_episode_motif_parameters.py",
+      "sha256": "9d310347da06ee621c7aeb6a692daeac538bb06b81812855530fb628f0c9b545",
       "migration_type": "RENAMED_IDENTICAL"
     }
   ],
-  "lineage": "provenance/scientific_code_lineage.json"
+  "lineage": "provenance/scientific_code_lineage.json",
+  "integrity_correction": {
+    "corrected_at_utc": "2026-12-05T17:32:30.871779+00:00",
+    "validated_tag": "thesis-validated-2026-10-11",
+    "validated_commit": "49f802a20f362975d50d5a59ac3ad194963b31b5",
+    "validated_script_count": 13,
+    "verification": "SHA-256 identical between validated tag, HEAD and working tree for all 13 scripts.",
+    "reason": "Update historical script paths and SHA-256 to the validated repository layout.",
+    "historical_manifest": "Previous manifest version preserved in Git history.",
+    "note": "Legacy migration_type values are retained as historical metadata and do not establish byte equality with the earlier layout."
+  }
 }
